@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notification xmlns="http://www.ripe.net/rpki/rrdp" version="1" serial="1" session_id="22b6f998-fea4-46b2-b455-7729559afde3">
+  <snapshot uri="https://my.server.com/data/rrdp/22b6f998-fea4-46b2-b455-7729559afde3/1/40385a02bd8c34ae/snapshot.xml" hash="1646e4b822c6a4ec06e839058411595dc388f2c63731fbe99f6cbe0d87f1b802" />
+</notification>
